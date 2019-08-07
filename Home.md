@@ -3,7 +3,7 @@
 #### This repo contains the ionic wrapper for the TEAMS mobile app.
 
 ## Installing
-1. Install nodejs (www.nodejs.org)
+1. Install nodejs (www.nodejs.org) . (for mac/brew do: npm install -g node nodejs)
 2. Install cordova ``npm install -g cordova``
 3. Install ionic ``npm install -g ionic``
 4. Install gulp ``npm install -g gulp``  
